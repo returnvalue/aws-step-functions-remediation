@@ -19,22 +19,19 @@ The infrastructure provisions the following resources:
    Ensure your local emulator (LocalStack) is running using Docker Compose:
    ```bash
    docker-compose up -d
-   
-```
+   ```
 
 2. **Initialize Terraform**
    Initialize the Terraform working directory to download necessary providers:
    ```bash
    terraform init
-   
-```
+   ```
 
 3. **Apply the Configuration**
    Deploy the infrastructure:
    ```bash
    terraform apply
-   
-```
+   ```
 
 ## Lab Objectives
 - Understand how to orchestrate multiple serverless functions sequentially.
